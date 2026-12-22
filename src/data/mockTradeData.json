@@ -1,0 +1,2429 @@
+[
+  {
+    "id": "centrifugal-pumps",
+    "name": "Centrifugal pumps",
+    "hsCode": "HS 8413.70",
+    "category": "Industrial Machinery & Fluid Handling",
+    "aliases": [
+      "centrifugal pumps",
+      "8413.70",
+      "hs 8413.70",
+      "841370",
+      "water pumps",
+      "industrial pumps"
+    ],
+    "unit": "per unit (standard 15 kW industrial)",
+    "overview": {
+      "insight": "Germany and Poland lead export opportunities for Centrifugal pumps (HS 8413.70) due to strong industrial replacement demand and 0% customs duty under EU Customs Union rules, while overall compliance risk remains Moderate due to EU Ecodesign energy-efficiency documentation.",
+      "topMarkets": [
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 92,
+          "reason": "Strong industrial replacement demand + 0% preferential tariff",
+          "whyThisRecommendation": "Germany is Europe's largest importer of industrial fluid-handling equipment, with sustained municipal water and chemical processing upgrades. Zero tariff under Customs Union/preferential origin and high B2B payment reliability yield a 92/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (4–6 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$1.42B",
+          "yoyGrowth": "+8.4%",
+          "scoreBreakdown": {
+            "demand": 94,
+            "tariffAdvantage": 96,
+            "paymentReliability": 92,
+            "logistics": 86
+          }
+        },
+        {
+          "country": "Poland",
+          "countryCode": "PL",
+          "region": "European Union",
+          "score": 88,
+          "reason": "Rapid manufacturing expansion + EU infrastructure funding",
+          "whyThisRecommendation": "Poland's manufacturing and municipal wastewater sectors are expanding rapidly with EU cohesion funds. Road freight transit is cost-effective and duty-free with an A.TR / EUR.1 movement certificate.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$480M",
+          "yoyGrowth": "+11.2%",
+          "scoreBreakdown": {
+            "demand": 91,
+            "tariffAdvantage": 95,
+            "paymentReliability": 82,
+            "logistics": 84
+          }
+        },
+        {
+          "country": "United Arab Emirates",
+          "countryCode": "AE",
+          "region": "Middle East",
+          "score": 81,
+          "reason": "Desalination & HVAC project boom + low port friction",
+          "whyThisRecommendation": "Jebel Ali serves as a regional re-export hub for GCC water infrastructure and district cooling projects. Standard 5% GCC tariff applies, offset by high unit margins and fast sea/air transit.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Moderate (5% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Good (10–14 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$390M",
+          "yoyGrowth": "+9.1%",
+          "scoreBreakdown": {
+            "demand": 88,
+            "tariffAdvantage": 72,
+            "paymentReliability": 80,
+            "logistics": 82
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 74,
+          "reason": "High infrastructure demand, offset by longer ocean transit & UL rules",
+          "whyThisRecommendation": "US water and energy infrastructure spending creates large order volumes, but UL/NSF-61 certification requirements and 18–24 day sea transit reduce short-term speed to market.",
+          "demand": "Moderate",
+          "demandTrend": "up",
+          "tariffAdvantage": "Moderate (0–2.5%)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (18–24 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$2.85B",
+          "yoyGrowth": "+5.6%",
+          "scoreBreakdown": {
+            "demand": 82,
+            "tariffAdvantage": 76,
+            "paymentReliability": 90,
+            "logistics": 52
+          }
+        }
+      ],
+      "riskSnapshot": {
+        "overallRisk": "Moderate",
+        "tariffRisk": "Low",
+        "sanctionsExposure": "Low",
+        "documentationComplexity": "Moderate",
+        "regulatoryChangeAlert": "EU Ecodesign MEI >= 0.40 efficiency verification & CBAM iron/steel content reporting",
+        "attentionPoints": [
+          "Verify Minimum Efficiency Index (MEI >= 0.40) and CE Declaration of Conformity for all EU-bound water pumps.",
+          "End-use screening required for high-capacity corrosion-resistant pumps (dual-use HS 8413.70 sub-checks).",
+          "Cast-iron pump housings imported into the EU require embedded emissions data under CBAM transitional rules."
+        ]
+      }
+    },
+    "marketIntelligence": {
+      "insight": "European Union markets dominate near-term ROI for HS 8413.70 due to duty-free access and energy-efficiency replacement cycles, while GCC and North America offer higher order ticket sizes with slightly longer lead times.",
+      "markets": [
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 92,
+          "reason": "Strong industrial replacement demand + 0% preferential tariff",
+          "whyThisRecommendation": "Germany is Europe's largest importer of industrial fluid-handling equipment, with sustained municipal water and chemical processing upgrades. Zero tariff under Customs Union/preferential origin and high B2B payment reliability yield a 92/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (4–6 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$1.42B",
+          "yoyGrowth": "+8.4%",
+          "scoreBreakdown": {
+            "demand": 94,
+            "tariffAdvantage": 96,
+            "paymentReliability": 92,
+            "logistics": 86
+          }
+        },
+        {
+          "country": "Poland",
+          "countryCode": "PL",
+          "region": "European Union",
+          "score": 88,
+          "reason": "Rapid manufacturing expansion + EU infrastructure funding",
+          "whyThisRecommendation": "Poland's manufacturing and municipal wastewater sectors are expanding rapidly with EU cohesion funds. Road freight transit is cost-effective and duty-free with an A.TR / EUR.1 movement certificate.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$480M",
+          "yoyGrowth": "+11.2%",
+          "scoreBreakdown": {
+            "demand": 91,
+            "tariffAdvantage": 95,
+            "paymentReliability": 82,
+            "logistics": 84
+          }
+        },
+        {
+          "country": "United Arab Emirates",
+          "countryCode": "AE",
+          "region": "Middle East",
+          "score": 81,
+          "reason": "Desalination & HVAC project boom + low port friction",
+          "whyThisRecommendation": "Jebel Ali serves as a regional re-export hub for GCC water infrastructure and district cooling projects. Standard 5% GCC tariff applies, offset by high unit margins and fast sea/air transit.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Moderate (5% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Good (10–14 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$390M",
+          "yoyGrowth": "+9.1%",
+          "scoreBreakdown": {
+            "demand": 88,
+            "tariffAdvantage": 72,
+            "paymentReliability": 80,
+            "logistics": 82
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 74,
+          "reason": "High infrastructure demand, offset by longer ocean transit & UL rules",
+          "whyThisRecommendation": "US water and energy infrastructure spending creates large order volumes, but UL/NSF-61 certification requirements and 18–24 day sea transit reduce short-term speed to market.",
+          "demand": "Moderate",
+          "demandTrend": "up",
+          "tariffAdvantage": "Moderate (0–2.5%)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (18–24 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$2.85B",
+          "yoyGrowth": "+5.6%",
+          "scoreBreakdown": {
+            "demand": 82,
+            "tariffAdvantage": 76,
+            "paymentReliability": 90,
+            "logistics": 52
+          }
+        },
+        {
+          "country": "Brazil",
+          "countryCode": "BR",
+          "region": "South America",
+          "score": 59,
+          "reason": "High MFN import tariffs (14%) and complex customs clearance",
+          "whyThisRecommendation": "While sanitation investments are growing, Brazil applies a 14% MFN duty plus cascading local taxes (IPI/ICMS) and strict SISCOMEX import licensing, compressing landed margins.",
+          "demand": "Moderate",
+          "demandTrend": "stable",
+          "tariffAdvantage": "Low (14% Duty)",
+          "paymentReliability": "Moderate",
+          "logistics": "Slow (24–30 days)",
+          "entryBarrier": "High",
+          "marketSize": "$310M",
+          "yoyGrowth": "+3.2%",
+          "scoreBreakdown": {
+            "demand": 72,
+            "tariffAdvantage": 38,
+            "paymentReliability": 66,
+            "logistics": 54
+          }
+        }
+      ]
+    },
+    "riskCompliance": {
+      "insight": "Tariff and sanctions risks are low across primary EU/GCC corridors, but technical compliance (CE, Ecodesign MEI, and dual-use end-user screening) requires pre-shipment verification.",
+      "overallRisk": "Moderate",
+      "tariffRate": "0% (EU/TR A.TR) | 0–2.5% (US MFN) | 5% (GCC)",
+      "sanctionsStatus": "Clear (Dual-Use End-Use Check Required for Chemical-Grade Alloys)",
+      "requiredDocs": [
+        {
+          "id": "doc-ci",
+          "name": "Commercial Invoice & Packing List",
+          "code": "CI / PL",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "Must state exact 8-digit HS code, motor kW rating, and net/gross weights."
+        },
+        {
+          "id": "doc-ce",
+          "name": "CE Declaration of Conformity & MEI Datasheet",
+          "code": "EU Reg 547/2012",
+          "mandatory": true,
+          "issuingAuthority": "Manufacturer / Notified Body",
+          "notes": "Required for EU customs and market surveillance; confirms MEI >= 0.40."
+        },
+        {
+          "id": "doc-atr",
+          "name": "Movement Certificate (A.TR / EUR.1) or Certificate of Origin",
+          "code": "A.TR / COO",
+          "mandatory": true,
+          "issuingAuthority": "Chamber of Commerce / Customs",
+          "notes": "Unlocks 0% preferential duty in EU and EFTA partner markets."
+        },
+        {
+          "id": "doc-euc",
+          "name": "End-User Statement (Dual-Use Screening)",
+          "code": "EUS-2B350",
+          "mandatory": false,
+          "issuingAuthority": "Importer / Consignee",
+          "notes": "Recommended if wetted parts use Hastelloy, PTFE, or silicon carbide."
+        }
+      ],
+      "regulatoryAlerts": [
+        {
+          "id": "alert-cbam",
+          "title": "EU CBAM Cast-Iron Component Reporting",
+          "jurisdiction": "European Union",
+          "severity": "Moderate",
+          "effectiveDate": "Active (Quarterly Reporting)",
+          "summary": "Importers may request precursor iron/steel embedded emissions data if pump casings are classified under covered iron/steel assemblies."
+        },
+        {
+          "id": "alert-ecodesign",
+          "title": "EU Ecodesign Lot 11 Enforcement Audit",
+          "jurisdiction": "Germany & Netherlands",
+          "severity": "Moderate",
+          "effectiveDate": "2026 Enforcement Cycle",
+          "summary": "Port authorities are spot-checking MEI efficiency plates on centrifugal water pumps between 1 kW and 150 kW."
+        }
+      ],
+      "attentionPoints": [
+        "Confirm whether pump impeller/casing metallurgy triggers EU Dual-Use List 2B350.i chemical-resistant screening.",
+        "Ensure wooden crating complies with ISPM-15 heat-treatment markings for all EU, US, and UAE arrivals.",
+        "Include serial number range on the packing list to speed up customs physical inspection."
+      ]
+    },
+    "pricingEvaluation": {
+      "insight": "Standard 15 kW industrial centrifugal pumps trade in a $1,180–$1,640 FOB benchmark band; margin risk is Low in Germany/UAE when locking stainless-steel input costs.",
+      "benchmarkRange": "$1,180 – $1,640",
+      "fobAverage": "$1,390 FOB",
+      "marginRisk": "Low",
+      "buyerRiskScore": 86,
+      "supplierRiskScore": 82,
+      "partners": [
+        {
+          "name": "RheinFluid Industrietechnik GmbH",
+          "country": "Germany",
+          "type": "Buyer",
+          "riskScore": 91,
+          "creditRating": "AA- (Euler Hermes)",
+          "paymentTerms": "CAD / 30 Days Net",
+          "note": "Established municipal & HVAC distributor with 12-year clean payment history."
+        },
+        {
+          "name": "Vistula Hydro Systems Sp. z o.o.",
+          "country": "Poland",
+          "type": "Buyer",
+          "riskScore": 83,
+          "creditRating": "A (Coface)",
+          "paymentTerms": "30% Advance, 70% Against B/L",
+          "note": "Fast-growing integrator; recommend credit insurance for orders above $150k."
+        },
+        {
+          "name": "GulfFlow Engineering LLC",
+          "country": "UAE",
+          "type": "Buyer",
+          "riskScore": 77,
+          "creditRating": "BBB+ (Local Bureau)",
+          "paymentTerms": "Confirmed Irrevocable L/C",
+          "note": "Project-based payment cycles; use irrevocable L/C at sight."
+        }
+      ],
+      "evaluationCriteria": [
+        {
+          "criterion": "Raw Material Pass-Through (316L Stainless / Cast Iron)",
+          "weight": "35%",
+          "benchmark": "Indexed +/- 3% quarterly",
+          "status": "Low"
+        },
+        {
+          "criterion": "Buyer Working Capital & DSO",
+          "weight": "30%",
+          "benchmark": "< 45 days average DSO",
+          "status": "Low"
+        },
+        {
+          "criterion": "Warranty & Spare-Parts Liability",
+          "weight": "20%",
+          "benchmark": "24 months standard industrial",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "FX Exposure (EUR / USD)",
+          "weight": "15%",
+          "benchmark": "Natural hedge or 60-day forward",
+          "status": "Low"
+        }
+      ]
+    },
+    "operationsAssistant": {
+      "insight": "CIF Hamburg or DAP Munich (for EU road) are the cleanest execution paths; prepare CE/MEI technical files and ISPM-15 pallet certificates before booking.",
+      "documentChecklist": [
+        {
+          "id": "ops-1",
+          "name": "Commercial Invoice (HS 8413.70.xx)",
+          "code": "CI",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "Include Incoterms 2020 rule, named place, and currency."
+        },
+        {
+          "id": "ops-2",
+          "name": "Detailed Packing List (ISPM-15 Crates)",
+          "code": "PL",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "Pallet dimensions, gross/net weight per crate."
+        },
+        {
+          "id": "ops-3",
+          "name": "CE Declaration & MEI Test Report",
+          "code": "CE-MEI",
+          "mandatory": true,
+          "issuingAuthority": "Manufacturer",
+          "notes": "Mandatory for EU customs release."
+        },
+        {
+          "id": "ops-4",
+          "name": "A.TR / EUR.1 Movement Certificate",
+          "code": "A.TR",
+          "mandatory": true,
+          "issuingAuthority": "Customs",
+          "notes": "Required for 0% duty preference into DE/PL."
+        },
+        {
+          "id": "ops-5",
+          "name": "Bill of Lading / CMR Road Consignment Note",
+          "code": "B/L or CMR",
+          "mandatory": true,
+          "issuingAuthority": "Carrier",
+          "notes": "Clean on-board B/L for sea; CMR for EU road."
+        }
+      ],
+      "recommendedIncoterms": [
+        {
+          "code": "DAP",
+          "name": "Delivered at Place (Named EU Warehouse)",
+          "recommendedFor": "Road freight to Germany / Poland",
+          "riskTransfer": "Upon arrival ready for unloading at buyer's facility",
+          "tradeOff": "Higher buyer satisfaction and simpler door-to-door pricing, but seller bears transit risk until arrival.",
+          "isPrimary": true
+        },
+        {
+          "code": "CIF",
+          "name": "Cost, Insurance & Freight (Port of Destination)",
+          "recommendedFor": "Sea freight to Jebel Ali (UAE) or US East Coast",
+          "riskTransfer": "When goods pass ship's rail at port of shipment",
+          "tradeOff": "Caps seller liability at origin port while still bundling competitive freight + minimum marine insurance."
+        },
+        {
+          "code": "FOB",
+          "name": "Free On Board (Origin Port)",
+          "recommendedFor": "Experienced buyers with global carrier contracts",
+          "riskTransfer": "On board vessel at origin port",
+          "tradeOff": "Lowest operational complexity for seller, but reduces margin capture on freight."
+        }
+      ],
+      "logisticsOptions": [
+        {
+          "mode": "Road Freight",
+          "transitTime": "4–6 days (EU Corridor)",
+          "costEstimate": "$1,450 – $2,100 per FTL / $180 per pallet",
+          "reliability": "High (96% on-time)",
+          "bestFor": "Germany, Poland, Central Europe replenishment"
+        },
+        {
+          "mode": "Sea Freight",
+          "transitTime": "10–14 days (UAE) / 18–24 days (US)",
+          "costEstimate": "$1,850 – $2,900 per 20ft FCL",
+          "reliability": "Moderate-High (88% on-time)",
+          "bestFor": "Bulk palletized pump shipments & project orders"
+        },
+        {
+          "mode": "Air Freight",
+          "transitTime": "2–3 days",
+          "costEstimate": "$3.80 – $5.20 / kg",
+          "reliability": "Very High (98% on-time)",
+          "bestFor": "Urgent spare impellers, mechanical seals, or sample units"
+        }
+      ]
+    },
+    "forecastScenarios": {
+      "insight": "Base-case demand for centrifugal pumps is projected to grow +7.8% YoY over the next 12 months, driven by EU industrial decarbonization and GCC water infrastructure.",
+      "demandOutlook": "+7.8% YoY (Strong Structural Tailwind)",
+      "freightTrend": "Stabilizing (-4% QoQ on EU-MEA lanes)",
+      "fxSensitivity": "Low",
+      "scenarios": [
+        {
+          "name": "Base",
+          "probability": "60%",
+          "demandChange": "+7.8% YoY",
+          "marginImpact": "+1.2% EBITDA",
+          "summary": "Steady EU municipal upgrades and industrial energy-efficiency retrofits sustain order backlogs with stable container rates.",
+          "drivers": [
+            "EU Ecodesign replacement cycle in Germany & Poland",
+            "Stable 316L stainless steel & cast iron input prices",
+            "Normalized port dwell times in Hamburg & Jebel Ali"
+          ]
+        },
+        {
+          "name": "Upside",
+          "probability": "25%",
+          "demandChange": "+13.5% YoY",
+          "marginImpact": "+3.4% EBITDA",
+          "summary": "Accelerated GCC desalination tenders and EU Green Deal industrial grants boost high-margin variable-speed pump orders.",
+          "drivers": [
+            "Fast-tracked UAE & Saudi water transmission tenders",
+            "Higher adoption of smart VFD-integrated pump skids",
+            "EUR strengthening +3% against USD"
+          ]
+        },
+        {
+          "name": "Downside",
+          "probability": "15%",
+          "demandChange": "+1.5% YoY",
+          "marginImpact": "-2.1% EBITDA",
+          "summary": "Industrial capex slowdown in Europe or Red Sea routing disruptions increase freight surcharges and delay project sign-offs.",
+          "drivers": [
+            "20–30% container rate spike on Asia/MEA sea lanes",
+            "Slower German manufacturing PMI delaying plant upgrades",
+            "Stricter CBAM compliance audits adding admin overhead"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "cotton-yarn",
+    "name": "Cotton yarn",
+    "hsCode": "HS 5205",
+    "category": "Textiles & Apparel Inputs",
+    "aliases": [
+      "cotton yarn",
+      "5205",
+      "hs 5205",
+      "combed cotton yarn",
+      "ring spun yarn"
+    ],
+    "unit": "per kg (Ne 30/1 combed ring-spun)",
+    "overview": {
+      "insight": "Italy and Portugal offer the highest opportunity scores for Cotton yarn (HS 5205) thanks to nearshoring apparel demand and 0% EU preferential entry, while compliance risk is Moderate due to OEKO-TEX and EU forced-labor traceability rules.",
+      "topMarkets": [
+        {
+          "country": "Italy",
+          "countryCode": "IT",
+          "region": "European Union",
+          "score": 89,
+          "reason": "High-value weaving demand + nearshoring shift from Asia",
+          "whyThisRecommendation": "Italian luxury and technical textile mills actively source Ne 30/1–40/1 combed cotton yarn with short lead times and GOTS/OEKO-TEX certification, yielding strong margin retention.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$1.15B",
+          "yoyGrowth": "+6.8%",
+          "scoreBreakdown": {
+            "demand": 90,
+            "tariffAdvantage": 95,
+            "paymentReliability": 84,
+            "logistics": 87
+          }
+        },
+        {
+          "country": "Portugal",
+          "countryCode": "PT",
+          "region": "European Union",
+          "score": 85,
+          "reason": "Fast-growing EU knitwear hub + sustainable yarn premium",
+          "whyThisRecommendation": "Portugal's northern knitwear cluster is expanding sustainable private-label production for European brands, rewarding certified organic and BCI cotton yarn suppliers.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Good (6–8 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$420M",
+          "yoyGrowth": "+7.5%",
+          "scoreBreakdown": {
+            "demand": 87,
+            "tariffAdvantage": 95,
+            "paymentReliability": 81,
+            "logistics": 77
+          }
+        },
+        {
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "region": "Europe (Non-EU)",
+          "score": 76,
+          "reason": "Stable specialty textile demand, moderate post-Brexit customs friction",
+          "whyThisRecommendation": "UK technical and home-textile mills provide reliable B2B payments, though UKCA/customs declarations and slightly higher freight costs keep the score in the moderate tier.",
+          "demand": "Moderate",
+          "demandTrend": "stable",
+          "tariffAdvantage": "High (0% FTA)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (7–10 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$210M",
+          "yoyGrowth": "+2.9%",
+          "scoreBreakdown": {
+            "demand": 71,
+            "tariffAdvantage": 88,
+            "paymentReliability": 89,
+            "logistics": 68
+          }
+        },
+        {
+          "country": "Bangladesh",
+          "countryCode": "BD",
+          "region": "South Asia",
+          "score": 63,
+          "reason": "Massive volume demand, but intense price competition & L/C delays",
+          "whyThisRecommendation": "Bangladesh is a top global yarn importer, yet aggressive Indian/Vietnamese pricing and local central-bank USD L/C bottlenecks create high margin and payment-timing risk.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Low (Bond Exempt Only)",
+          "paymentReliability": "Moderate",
+          "logistics": "Slow (20–26 days)",
+          "entryBarrier": "High",
+          "marketSize": "$2.90B",
+          "yoyGrowth": "+9.0%",
+          "scoreBreakdown": {
+            "demand": 95,
+            "tariffAdvantage": 50,
+            "paymentReliability": 48,
+            "logistics": 52
+          }
+        }
+      ],
+      "riskSnapshot": {
+        "overallRisk": "Moderate",
+        "tariffRisk": "Low",
+        "sanctionsExposure": "Moderate",
+        "documentationComplexity": "Moderate",
+        "regulatoryChangeAlert": "EU Forced Labour Regulation & Digital Product Passport (DPP) fiber traceability",
+        "attentionPoints": [
+          "Maintain bale-level cotton origin records (UFLPA / EU Forced Labour compliance) to avoid customs holds.",
+          "OEKO-TEX Standard 100 or GOTS certification is increasingly mandatory for Italian and Portuguese mills.",
+          "Monitor ICE Cotton #2 futures volatility when quoting fixed prices beyond 45 days."
+        ]
+      }
+    },
+    "marketIntelligence": {
+      "insight": "European nearshoring favors certified combed and organic cotton yarns (HS 5205), where 3–5 day road/short-sea delivery commands an 8–12% price premium over Asian bulk shipments.",
+      "markets": [
+        {
+          "country": "Italy",
+          "countryCode": "IT",
+          "region": "European Union",
+          "score": 89,
+          "reason": "High-value weaving demand + nearshoring shift from Asia",
+          "whyThisRecommendation": "Italian luxury and technical textile mills actively source Ne 30/1–40/1 combed cotton yarn with short lead times and GOTS/OEKO-TEX certification, yielding strong margin retention.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$1.15B",
+          "yoyGrowth": "+6.8%",
+          "scoreBreakdown": {
+            "demand": 90,
+            "tariffAdvantage": 95,
+            "paymentReliability": 84,
+            "logistics": 87
+          }
+        },
+        {
+          "country": "Portugal",
+          "countryCode": "PT",
+          "region": "European Union",
+          "score": 85,
+          "reason": "Fast-growing EU knitwear hub + sustainable yarn premium",
+          "whyThisRecommendation": "Portugal's northern knitwear cluster is expanding sustainable private-label production for European brands, rewarding certified organic and BCI cotton yarn suppliers.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Good (6–8 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$420M",
+          "yoyGrowth": "+7.5%",
+          "scoreBreakdown": {
+            "demand": 87,
+            "tariffAdvantage": 95,
+            "paymentReliability": 81,
+            "logistics": 77
+          }
+        },
+        {
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "region": "Europe (Non-EU)",
+          "score": 76,
+          "reason": "Stable specialty textile demand, moderate post-Brexit customs friction",
+          "whyThisRecommendation": "UK technical and home-textile mills provide reliable B2B payments, though UKCA/customs declarations and slightly higher freight costs keep the score in the moderate tier.",
+          "demand": "Moderate",
+          "demandTrend": "stable",
+          "tariffAdvantage": "High (0% FTA)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (7–10 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$210M",
+          "yoyGrowth": "+2.9%",
+          "scoreBreakdown": {
+            "demand": 71,
+            "tariffAdvantage": 88,
+            "paymentReliability": 89,
+            "logistics": 68
+          }
+        },
+        {
+          "country": "Bangladesh",
+          "countryCode": "BD",
+          "region": "South Asia",
+          "score": 63,
+          "reason": "Massive volume demand, but intense price competition & L/C delays",
+          "whyThisRecommendation": "Bangladesh is a top global yarn importer, yet aggressive Indian/Vietnamese pricing and local central-bank USD L/C bottlenecks create high margin and payment-timing risk.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Low (Bond Exempt Only)",
+          "paymentReliability": "Moderate",
+          "logistics": "Slow (20–26 days)",
+          "entryBarrier": "High",
+          "marketSize": "$2.90B",
+          "yoyGrowth": "+9.0%",
+          "scoreBreakdown": {
+            "demand": 95,
+            "tariffAdvantage": 50,
+            "paymentReliability": 48,
+            "logistics": 52
+          }
+        }
+      ]
+    },
+    "riskCompliance": {
+      "insight": "Fiber origin traceability is the primary compliance gate for HS 5205. EU and US buyers require documented gin-to-spinner chain-of-custody alongside standard OEKO-TEX certificates.",
+      "overallRisk": "Moderate",
+      "tariffRate": "0% (EU A.TR / UK FTA) | 4–8% (Non-Preferential MFN)",
+      "sanctionsStatus": "Traceability Audit Required (Cotton Origin Screening)",
+      "requiredDocs": [
+        {
+          "id": "yarn-ci",
+          "name": "Commercial Invoice & Yarn Spec Sheet",
+          "code": "CI / SPEC",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "Specify Ne count, combed/carded, twist direction, and single/plied."
+        },
+        {
+          "id": "yarn-oeko",
+          "name": "OEKO-TEX Standard 100 / GOTS Transaction Certificate",
+          "code": "OEKO / GOTS",
+          "mandatory": true,
+          "issuingAuthority": "Accredited Testing Body",
+          "notes": "Required by 85%+ of EU apparel and home-textile buyers."
+        },
+        {
+          "id": "yarn-origin",
+          "name": "Raw Cotton Bale Origin & Ginning Affidavit",
+          "code": "TRACE-5205",
+          "mandatory": true,
+          "issuingAuthority": "Spinner / Ginning Mill",
+          "notes": "Proves non-restricted cotton origin for EU/US customs."
+        },
+        {
+          "id": "yarn-atr",
+          "name": "A.TR / EUR.1 Movement Certificate",
+          "code": "A.TR / EUR.1",
+          "mandatory": true,
+          "issuingAuthority": "Customs",
+          "notes": "Grants 0% import duty into Italy, Portugal, and EU."
+        }
+      ],
+      "regulatoryAlerts": [
+        {
+          "id": "alert-dpp",
+          "title": "EU Ecodesign & Digital Product Passport (Textiles)",
+          "jurisdiction": "European Union",
+          "severity": "Moderate",
+          "effectiveDate": "Phased 2026–2027",
+          "summary": "EU apparel brands are pre-requiring fiber-origin and dye-lot data from Tier-2 yarn suppliers."
+        },
+        {
+          "id": "alert-uflpa",
+          "title": "Forced-Labor Cotton Supply Chain Audits",
+          "jurisdiction": "US & EU",
+          "severity": "High",
+          "effectiveDate": "Active Enforcement",
+          "summary": "Unverified blended cotton lots face immediate detention at port unless isotopic or bale-level provenance is attached."
+        }
+      ],
+      "attentionPoints": [
+        "Avoid blending uncertified spot-market cotton into export lots bound for EU or US brands.",
+        "Ensure moisture-regain tolerance (8.5% standard) is explicitly stated in the sales contract.",
+        "Use confirmed irrevocable L/C for South Asian buyers to mitigate local FX rationing."
+      ]
+    },
+    "pricingEvaluation": {
+      "insight": "Ne 30/1 combed ring-spun cotton yarn trades at $3.15–$3.65/kg FOB; margin risk is Moderate due to raw cotton basis swings and energy costs in spinning.",
+      "benchmarkRange": "$3.15 – $3.65 / kg",
+      "fobAverage": "$3.42 / kg FOB",
+      "marginRisk": "Moderate",
+      "buyerRiskScore": 79,
+      "supplierRiskScore": 84,
+      "partners": [
+        {
+          "name": "Tessitura Lombarda S.r.l.",
+          "country": "Italy",
+          "type": "Buyer",
+          "riskScore": 88,
+          "creditRating": "A+ (Cerved)",
+          "paymentTerms": "60 Days CAD / Credit Insured",
+          "note": "Tier-1 shirting weaver with consistent quarterly drawdowns."
+        },
+        {
+          "name": "Minho Knitwear & Fabrics Lda",
+          "country": "Portugal",
+          "type": "Buyer",
+          "riskScore": 82,
+          "creditRating": "A- (Coface)",
+          "paymentTerms": "30% Deposit, 70% Net 30",
+          "note": "Strong sustainable jersey demand; prefers GOTS organic lots."
+        },
+        {
+          "name": "Dhaka Apparel Sourcing Ltd",
+          "country": "Bangladesh",
+          "type": "Buyer",
+          "riskScore": 61,
+          "creditRating": "BB (Local)",
+          "paymentTerms": "100% Confirmed L/C at Sight",
+          "note": "High volume but sensitive to $0.05/kg price undercutting and L/C opening delays."
+        }
+      ],
+      "evaluationCriteria": [
+        {
+          "criterion": "ICE Cotton #2 & Basis Spread",
+          "weight": "45%",
+          "benchmark": "Hedged on order confirmation",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "Spinning Conversion Cost (Energy)",
+          "weight": "25%",
+          "benchmark": "$0.95 – $1.15 / kg",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "Buyer Credit & L/C Quality",
+          "weight": "20%",
+          "benchmark": "Euler/Coface covered or Confirmed L/C",
+          "status": "Low"
+        },
+        {
+          "criterion": "Quality Claim Tolerance (Uster CV%)",
+          "weight": "10%",
+          "benchmark": "< 11.5% Uster unevenness",
+          "status": "Low"
+        }
+      ]
+    },
+    "operationsAssistant": {
+      "insight": "Containerized sea/short-sea or Ro-Ro road freight on pallets keeps cone damage below 0.3%; attach Uster quality test reports to prevent destination claims.",
+      "documentChecklist": [
+        {
+          "id": "y-ops-1",
+          "name": "Commercial Invoice & Packing List (Carton/Pallet Count)",
+          "code": "CI / PL",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "List lot number, cone weight, and moisture-adjusted net weight."
+        },
+        {
+          "id": "y-ops-2",
+          "name": "Uster Quality & Lab Test Certificate",
+          "code": "USTER-QC",
+          "mandatory": true,
+          "issuingAuthority": "Mill QA Lab",
+          "notes": "Reduces destination shade/strength disputes."
+        },
+        {
+          "id": "y-ops-3",
+          "name": "GOTS / OEKO-TEX Scope & Transaction Cert",
+          "code": "TC",
+          "mandatory": true,
+          "issuingAuthority": "Control Union / Hohenstein",
+          "notes": "Must match exact invoice weight."
+        },
+        {
+          "id": "y-ops-4",
+          "name": "A.TR / Certificate of Origin",
+          "code": "A.TR / COO",
+          "mandatory": true,
+          "issuingAuthority": "Customs",
+          "notes": "Required for EU duty-free entry."
+        }
+      ],
+      "recommendedIncoterms": [
+        {
+          "code": "CIF",
+          "name": "Cost, Insurance & Freight (Genoa / Leixoes)",
+          "recommendedFor": "Short-sea container shipments to Italy & Portugal",
+          "riskTransfer": "At port of loading",
+          "tradeOff": "Balanced control over freight rates while transferring marine transit risk at origin.",
+          "isPrimary": true
+        },
+        {
+          "code": "DAP",
+          "name": "Delivered at Place (Mill Warehouse)",
+          "recommendedFor": "Urgent truckloads to Northern Italy",
+          "riskTransfer": "At buyer's unloading bay",
+          "tradeOff": "Wins urgent replenishment orders but requires cargo insurance for full road leg."
+        },
+        {
+          "code": "FOB",
+          "name": "Free On Board",
+          "recommendedFor": "Large Asian / South Asian buyers",
+          "riskTransfer": "On board vessel",
+          "tradeOff": "Buyer controls main carriage; avoids freight-rate volatility."
+        }
+      ],
+      "logisticsOptions": [
+        {
+          "mode": "Sea Freight",
+          "transitTime": "4–7 days (Med Short-Sea) / 20–26 days (South Asia)",
+          "costEstimate": "$1,100 – $1,650 per 40ft HC (20–22 MT)",
+          "reliability": "High (92% on-time)",
+          "bestFor": "Standard 20 MT container lots"
+        },
+        {
+          "mode": "Road Freight",
+          "transitTime": "3–5 days (Italy)",
+          "costEstimate": "$2,400 – $3,100 per FTL",
+          "reliability": "Very High (96% on-time)",
+          "bestFor": "Just-in-time weaving & knitwear replenishment"
+        },
+        {
+          "mode": "Air Freight",
+          "transitTime": "1–2 days",
+          "costEstimate": "$3.20 – $4.50 / kg",
+          "reliability": "Very High (99% on-time)",
+          "bestFor": "Sample cones & lab-dip approvals only"
+        }
+      ]
+    },
+    "forecastScenarios": {
+      "insight": "Combed cotton yarn demand is projected to grow +5.4% YoY in Europe as apparel brands shorten supply chains, though raw cotton volatility keeps margins sensitive.",
+      "demandOutlook": "+5.4% YoY (Nearshoring Recovery)",
+      "freightTrend": "Flat (+1% QoQ on Med lanes)",
+      "fxSensitivity": "Moderate",
+      "scenarios": [
+        {
+          "name": "Base",
+          "probability": "55%",
+          "demandChange": "+5.4% YoY",
+          "marginImpact": "+0.8% EBITDA",
+          "summary": "European retail restocking continues at a measured pace with ICE Cotton #2 trading in a 72–80 cents/lb band.",
+          "drivers": [
+            "Steady EU nearshoring orders in Italy & Portugal",
+            "Balanced global cotton harvest supply",
+            "Stable Mediterranean short-sea container capacity"
+          ]
+        },
+        {
+          "name": "Upside",
+          "probability": "25%",
+          "demandChange": "+10.2% YoY",
+          "marginImpact": "+2.6% EBITDA",
+          "summary": "Stronger European consumer apparel spending and stricter Asian traceability enforcement shift extra volume to near-EU spinners.",
+          "drivers": [
+            "Accelerated brand shift away from high-risk cotton origins",
+            "Organic/recycled cotton yarn premiums widening",
+            "Lower energy costs in spinning mills"
+          ]
+        },
+        {
+          "name": "Downside",
+          "probability": "20%",
+          "demandChange": "-2.0% YoY",
+          "marginImpact": "-1.9% EBITDA",
+          "summary": "Raw cotton price spike combined with sluggish EU retail demand squeezes spinner conversion margins.",
+          "drivers": [
+            "Weather-driven cotton crop shortfall lifting raw fiber +15%",
+            "Aggressive price dumping from surplus Asian yarn inventory",
+            "Delayed buyer orders due to higher retail markdowns"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "solar-panels",
+    "name": "Solar panels",
+    "hsCode": "HS 8541.43",
+    "category": "Renewable Energy & Cleantech",
+    "aliases": [
+      "solar panels",
+      "8541.43",
+      "hs 8541.43",
+      "photovoltaic modules",
+      "pv panels",
+      "solar modules"
+    ],
+    "unit": "per Wp (N-type TOPCon 580W+ module)",
+    "overview": {
+      "insight": "Spain and Germany lead export opportunities for Solar panels (HS 8541.43) on utility-scale and commercial rooftop demand, while overall risk is High in the US due to anti-dumping/CVD duties and forced-labor polysilicon audits.",
+      "topMarkets": [
+        {
+          "country": "Spain",
+          "countryCode": "ES",
+          "region": "European Union",
+          "score": 87,
+          "reason": "Strong utility-scale solar pipeline + 0% EU import duty",
+          "whyThisRecommendation": "Spain remains one of Europe's fastest-growing utility PV markets with high solar irradiation, active PPA pipelines, and straightforward IEC 61215/61730 port clearance.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Good (6–9 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$2.10B",
+          "yoyGrowth": "+14.5%",
+          "scoreBreakdown": {
+            "demand": 93,
+            "tariffAdvantage": 95,
+            "paymentReliability": 80,
+            "logistics": 79
+          }
+        },
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 84,
+          "reason": "C&I rooftop incentives + high grid-parity adoption",
+          "whyThisRecommendation": "Germany's Solarpaket reforms sustain commercial and residential rooftop installations, favoring high-efficiency N-type TOPCon modules with strong bankability.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (4–6 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$3.40B",
+          "yoyGrowth": "+11.0%",
+          "scoreBreakdown": {
+            "demand": 88,
+            "tariffAdvantage": 92,
+            "paymentReliability": 92,
+            "logistics": 82
+          }
+        },
+        {
+          "country": "South Africa",
+          "countryCode": "ZA",
+          "region": "Sub-Saharan Africa",
+          "score": 73,
+          "reason": "Grid-resilience C&I demand, offset by 10% tariff & port congestion",
+          "whyThisRecommendation": "Private C&I solar + storage demand remains resilient, though a 10% import duty on assembled modules and Durban port dwell times moderate the score.",
+          "demand": "Moderate",
+          "demandTrend": "up",
+          "tariffAdvantage": "Low (10% Duty)",
+          "paymentReliability": "Moderate",
+          "logistics": "Moderate (18–24 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$640M",
+          "yoyGrowth": "+8.2%",
+          "scoreBreakdown": {
+            "demand": 84,
+            "tariffAdvantage": 55,
+            "paymentReliability": 72,
+            "logistics": 62
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 54,
+          "reason": "High ASPs, but severe Section 301/AD-CVD & UFLPA detention risk",
+          "whyThisRecommendation": "Although US module prices are elevated, Section 301 tariffs, Southeast Asia AD/CVD circumvention duties, and strict UFLPA polysilicon traceability create high financial and customs-hold risk.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Very Low (AD/CVD + 301)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (20–26 days)",
+          "entryBarrier": "High",
+          "marketSize": "$8.90B",
+          "yoyGrowth": "+12.8%",
+          "scoreBreakdown": {
+            "demand": 92,
+            "tariffAdvantage": 22,
+            "paymentReliability": 90,
+            "logistics": 50
+          }
+        }
+      ],
+      "riskSnapshot": {
+        "overallRisk": "High",
+        "tariffRisk": "High",
+        "sanctionsExposure": "High",
+        "documentationComplexity": "High",
+        "regulatoryChangeAlert": "EU Net-Zero Industry Act (NZIA) resilience criteria & US AD/CVD cell origin audits",
+        "attentionPoints": [
+          "Full polysilicon-to-wafer-to-cell BOM traceability is mandatory to clear US CBP UFLPA inspections.",
+          "EU public solar tenders now apply non-price sustainability & supply-chain diversification scoring under NZIA.",
+          "WEEE (e-waste) producer registration is required prior to placing PV modules on the German or Spanish market."
+        ]
+      }
+    },
+    "marketIntelligence": {
+      "insight": "European markets (Spain, Germany) offer predictable 0% tariff entry for HS 8541.43, whereas the US market is effectively gated behind heavy AD/CVD and cell-origin compliance hurdles.",
+      "markets": [
+        {
+          "country": "Spain",
+          "countryCode": "ES",
+          "region": "European Union",
+          "score": 87,
+          "reason": "Strong utility-scale solar pipeline + 0% EU import duty",
+          "whyThisRecommendation": "Spain remains one of Europe's fastest-growing utility PV markets with high solar irradiation, active PPA pipelines, and straightforward IEC 61215/61730 port clearance.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Good (6–9 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$2.10B",
+          "yoyGrowth": "+14.5%",
+          "scoreBreakdown": {
+            "demand": 93,
+            "tariffAdvantage": 95,
+            "paymentReliability": 80,
+            "logistics": 79
+          }
+        },
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 84,
+          "reason": "C&I rooftop incentives + high grid-parity adoption",
+          "whyThisRecommendation": "Germany's Solarpaket reforms sustain commercial and residential rooftop installations, favoring high-efficiency N-type TOPCon modules with strong bankability.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (4–6 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$3.40B",
+          "yoyGrowth": "+11.0%",
+          "scoreBreakdown": {
+            "demand": 88,
+            "tariffAdvantage": 92,
+            "paymentReliability": 92,
+            "logistics": 82
+          }
+        },
+        {
+          "country": "South Africa",
+          "countryCode": "ZA",
+          "region": "Sub-Saharan Africa",
+          "score": 73,
+          "reason": "Grid-resilience C&I demand, offset by 10% tariff & port congestion",
+          "whyThisRecommendation": "Private C&I solar + storage demand remains resilient, though a 10% import duty on assembled modules and Durban port dwell times moderate the score.",
+          "demand": "Moderate",
+          "demandTrend": "up",
+          "tariffAdvantage": "Low (10% Duty)",
+          "paymentReliability": "Moderate",
+          "logistics": "Moderate (18–24 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$640M",
+          "yoyGrowth": "+8.2%",
+          "scoreBreakdown": {
+            "demand": 84,
+            "tariffAdvantage": 55,
+            "paymentReliability": 72,
+            "logistics": 62
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 54,
+          "reason": "High ASPs, but severe Section 301/AD-CVD & UFLPA detention risk",
+          "whyThisRecommendation": "Although US module prices are elevated, Section 301 tariffs, Southeast Asia AD/CVD circumvention duties, and strict UFLPA polysilicon traceability create high financial and customs-hold risk.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Very Low (AD/CVD + 301)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (20–26 days)",
+          "entryBarrier": "High",
+          "marketSize": "$8.90B",
+          "yoyGrowth": "+12.8%",
+          "scoreBreakdown": {
+            "demand": 92,
+            "tariffAdvantage": 22,
+            "paymentReliability": 90,
+            "logistics": 50
+          }
+        }
+      ]
+    },
+    "riskCompliance": {
+      "insight": "HS 8541.43 carries High regulatory scrutiny globally. EU markets require IEC/CE/WEEE compliance, while US shipments face steep AD/CVD and forced-labor supply chain documentation.",
+      "overallRisk": "High",
+      "tariffRate": "0% (EU MFN) | 10% (South Africa) | 25–250%+ (US Sec 301 / AD-CVD)",
+      "sanctionsStatus": "High Scrutiny (Polysilicon & Cell Origin Traceability Required)",
+      "requiredDocs": [
+        {
+          "id": "pv-iec",
+          "name": "IEC 61215 / IEC 61730 & CE Declaration",
+          "code": "IEC / CE",
+          "mandatory": true,
+          "issuingAuthority": "TUV / UL / Accredited Lab",
+          "notes": "Mandatory safety and performance qualification for EU grid connection."
+        },
+        {
+          "id": "pv-weee",
+          "name": "WEEE / EAR Producer Registration",
+          "code": "WEEE-EU",
+          "mandatory": true,
+          "issuingAuthority": "National Registry (e.g. Stiftung EAR)",
+          "notes": "Must be active before customs clearance in Germany/Spain."
+        },
+        {
+          "id": "pv-trace",
+          "name": "Polysilicon, Ingot, Wafer & Cell Origin BOM",
+          "code": "BOM-TRACE",
+          "mandatory": true,
+          "issuingAuthority": "Manufacturer",
+          "notes": "Critical for US CBP UFLPA and EU NZIA resilience audits."
+        },
+        {
+          "id": "pv-flash",
+          "name": "Pallet Flash-Test & EL Inspection Report",
+          "code": "FLASH-EL",
+          "mandatory": false,
+          "issuingAuthority": "Factory QA / SGS",
+          "notes": "Prevents power-output and micro-crack warranty claims."
+        }
+      ],
+      "regulatoryAlerts": [
+        {
+          "id": "alert-nzia",
+          "title": "EU Net-Zero Industry Act (NZIA) Auction Criteria",
+          "jurisdiction": "European Union",
+          "severity": "Moderate",
+          "effectiveDate": "Active in Public Tenders",
+          "summary": "Public renewable auctions award up to 30% non-price scoring for non-concentrated supply chains and carbon footprint."
+        },
+        {
+          "id": "alert-adcvd",
+          "title": "US AD/CVD & Section 301 Tariff Enforcement",
+          "jurisdiction": "United States",
+          "severity": "High",
+          "effectiveDate": "Active",
+          "summary": "Modules using cells or wafers from covered jurisdictions face retroactive duty assessments and CBP holds."
+        }
+      ],
+      "attentionPoints": [
+        "Verify cell origin separately from module assembly country—customs authorities test cell origin for tariff classification.",
+        "Confirm WEEE take-back scheme registration in each EU destination country.",
+        "Require shock-indicator stickers on every 40ft HC container of glass-glass bifacial modules."
+      ]
+    },
+    "pricingEvaluation": {
+      "insight": "N-type TOPCon utility modules trade in a tight $0.105–$0.135/Wp FOB range in Europe; margin risk is High due to global module oversupply and rapid cell-tech depreciation.",
+      "benchmarkRange": "$0.105 – $0.135 / Wp",
+      "fobAverage": "$0.118 / Wp FOB",
+      "marginRisk": "High",
+      "buyerRiskScore": 81,
+      "supplierRiskScore": 74,
+      "partners": [
+        {
+          "name": "IberiaSolar EPC & Development S.L.",
+          "country": "Spain",
+          "type": "Buyer",
+          "riskScore": 84,
+          "creditRating": "A (Axesor)",
+          "paymentTerms": "20% Advance, 80% Against B/L",
+          "note": "Utility EPC with project-finance backing; requires Tier-1 bankability report."
+        },
+        {
+          "name": "NordWatt Distribution GmbH",
+          "country": "Germany",
+          "type": "Buyer",
+          "riskScore": 89,
+          "creditRating": "AA- (Creditreform)",
+          "paymentTerms": "30 Days Net (Insured)",
+          "note": "High-volume C&I wholesaler; strict on flash-test tolerance (+3%/-0%)."
+        },
+        {
+          "name": "CapeGrid Renewables (Pty) Ltd",
+          "country": "South Africa",
+          "type": "Buyer",
+          "riskScore": 69,
+          "creditRating": "BBB- (Local)",
+          "paymentTerms": "Confirmed L/C at Sight",
+          "note": "Good demand, but ZAR FX swings require USD-denominated L/C."
+        }
+      ],
+      "evaluationCriteria": [
+        {
+          "criterion": "ASP Erosion vs. Inventory Holding Time",
+          "weight": "40%",
+          "benchmark": "< 21 days warehouse dwell",
+          "status": "High"
+        },
+        {
+          "criterion": "Polysilicon & Silver Paste Cost",
+          "weight": "25%",
+          "benchmark": "Spot-linked quarterly",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "Bankability & Warranty Reserve",
+          "weight": "20%",
+          "benchmark": "25–30 yr linear output warranty",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "Marine Breakage & Claim Rate",
+          "weight": "15%",
+          "benchmark": "< 0.4% micro-crack rate",
+          "status": "Low"
+        }
+      ]
+    },
+    "operationsAssistant": {
+      "insight": "40ft High-Cube containers hold ~360–400 kWp per box; use CIF Valencia/Hamburg with full all-risk marine insurance covering glass breakage.",
+      "documentChecklist": [
+        {
+          "id": "pv-ops-1",
+          "name": "Commercial Invoice & Serialized Packing List",
+          "code": "CI / PL",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "Include exact Wp total, module count, and pallet serial ranges."
+        },
+        {
+          "id": "pv-ops-2",
+          "name": "IEC 61215 / 61730 & CE Conformity Pack",
+          "code": "IEC-CE",
+          "mandatory": true,
+          "issuingAuthority": "TUV / Manufacturer",
+          "notes": "Required for EU port clearance and EPC handover."
+        },
+        {
+          "id": "pv-ops-3",
+          "name": "Flash-Test CSV & EL Imaging Summary",
+          "code": "FLASH",
+          "mandatory": true,
+          "issuingAuthority": "Factory QA",
+          "notes": "Sent electronically to buyer prior to vessel arrival."
+        },
+        {
+          "id": "pv-ops-4",
+          "name": "Polysilicon / Cell Origin Declaration",
+          "code": "ORIGIN-BOM",
+          "mandatory": true,
+          "issuingAuthority": "Manufacturer",
+          "notes": "Required for customs & ESG lender sign-off."
+        }
+      ],
+      "recommendedIncoterms": [
+        {
+          "code": "CIF",
+          "name": "Cost, Insurance & Freight (Valencia / Hamburg)",
+          "recommendedFor": "Utility & C&I container shipments to Europe",
+          "riskTransfer": "At port of loading",
+          "tradeOff": "Standard PV industry practice; ensure Clause A (All Risks) marine insurance covers glass breakage.",
+          "isPrimary": true
+        },
+        {
+          "code": "DDP",
+          "name": "Delivered Duty Paid (Project Site)",
+          "recommendedFor": "Turnkey EPC buyers with local entity support",
+          "riskTransfer": "At solar farm site",
+          "tradeOff": "Commands higher contract price, but seller manages import VAT and customs clearance."
+        },
+        {
+          "code": "FOB",
+          "name": "Free On Board",
+          "recommendedFor": "Large European distributors with Maersk/MSC contracts",
+          "riskTransfer": "On board vessel",
+          "tradeOff": "Eliminates ocean freight exposure for the seller."
+        }
+      ],
+      "logisticsOptions": [
+        {
+          "mode": "Sea Freight",
+          "transitTime": "6–9 days (Med) / 18–24 days (Africa/US)",
+          "costEstimate": "$1,900 – $3,400 per 40ft HC",
+          "reliability": "Moderate-High (87% on-time)",
+          "bestFor": "All utility & wholesale PV module shipments"
+        },
+        {
+          "mode": "Road Freight",
+          "transitTime": "3–5 days (Intra-EU)",
+          "costEstimate": "$2,200 – $2,950 per FTL",
+          "reliability": "High (95% on-time)",
+          "bestFor": "Port-to-project-site final-mile delivery in Spain/Germany"
+        },
+        {
+          "mode": "Air Freight",
+          "transitTime": "2–3 days",
+          "costEstimate": "$4.10 – $5.80 / kg",
+          "reliability": "Very High (98% on-time)",
+          "bestFor": "Certification test samples only (not commercial)"
+        }
+      ]
+    },
+    "forecastScenarios": {
+      "insight": "European solar module demand is projected to grow +11.5% YoY, though global manufacturing overcapacity keeps ASP pressure elevated across the next 4 quarters.",
+      "demandOutlook": "+11.5% YoY (Strong Volume, Competitive Pricing)",
+      "freightTrend": "Moderate Volatility (+3% QoQ)",
+      "fxSensitivity": "Moderate",
+      "scenarios": [
+        {
+          "name": "Base",
+          "probability": "55%",
+          "demandChange": "+11.5% YoY",
+          "marginImpact": "Flat (0.0% EBITDA)",
+          "summary": "High utility and C&I installation volume absorbs supply, while ASPs stabilize near $0.11/Wp in Europe.",
+          "drivers": [
+            "Grid-connection backlog gradual clearance in Spain & Germany",
+            "Shift from PERC to higher-efficiency N-type TOPCon/HJT",
+            "Battery storage co-location driving evening-peak PV ROI"
+          ]
+        },
+        {
+          "name": "Upside",
+          "probability": "20%",
+          "demandChange": "+18.0% YoY",
+          "marginImpact": "+2.8% EBITDA",
+          "summary": "Tier-2 factory consolidation reduces oversupply and EU NZIA non-price criteria lift margins for compliant, traceable suppliers.",
+          "drivers": [
+            "Supply rationalization lifting module ASPs by +8%",
+            "Faster EU permitting for commercial rooftop & agri-PV",
+            "Lower ocean freight rates on Mediterranean routes"
+          ]
+        },
+        {
+          "name": "Downside",
+          "probability": "25%",
+          "demandChange": "+4.0% YoY",
+          "marginImpact": "-3.2% EBITDA",
+          "summary": "Negative wholesale power prices during midday hours slow merchant solar PPA signings, while port tariffs or anti-dumping probes disrupt flows.",
+          "drivers": [
+            "EU trade-defense investigation into imported PV modules",
+            "Grid curtailment in Spain delaying utility CODs",
+            "Further polysilicon/wafer price deflation eroding inventory value"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "ev-battery-packs",
+    "name": "EV battery packs",
+    "hsCode": "HS 8507.60",
+    "category": "Automotive Electrification & Energy Storage",
+    "aliases": [
+      "ev battery packs",
+      "ev battery packs (hs 8507.60)",
+      "8507.60",
+      "hs 8507.60",
+      "850760",
+      "lithium-ion battery packs",
+      "ev batteries",
+      "traction battery packs"
+    ],
+    "unit": "per kWh (high-voltage automotive pack)",
+    "overview": {
+      "insight": "Germany and Hungary lead export opportunities for EV battery packs (HS 8507.60) due to OEM assembly concentration and 0% preferential EU duty, while compliance risk is High because of UN 38.3 Class 9 dangerous-goods transport and EU Battery Passport traceability.",
+      "topMarkets": [
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 89,
+          "reason": "OEM gigafactory demand + 0% duty with Rules of Origin",
+          "whyThisRecommendation": "Germany anchors European EV powertrain assembly with persistent tier-1 pack sourcing demand. Zero customs duty under preferential origin and AAA/AA-rated OEM payment reliability drive an 89/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Pref.)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (5–7 days ADR)",
+          "entryBarrier": "High",
+          "marketSize": "$8.40B",
+          "yoyGrowth": "+21.5%",
+          "scoreBreakdown": {
+            "demand": 95,
+            "tariffAdvantage": 90,
+            "paymentReliability": 93,
+            "logistics": 74
+          }
+        },
+        {
+          "country": "Hungary",
+          "countryCode": "HU",
+          "region": "European Union",
+          "score": 85,
+          "reason": "Fastest-growing Central European EV assembly hub",
+          "whyThisRecommendation": "Hungary hosts major European OEM and tier-1 battery integration plants in Debrecen and Győr. Direct ADR road corridors and duty-free EU market access keep landed costs competitive.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Pref.)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days ADR)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$2.95B",
+          "yoyGrowth": "+28.4%",
+          "scoreBreakdown": {
+            "demand": 94,
+            "tariffAdvantage": 89,
+            "paymentReliability": 80,
+            "logistics": 72
+          }
+        },
+        {
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "region": "Europe (Non-EU)",
+          "score": 80,
+          "reason": "ZEV mandate demand + TCA 0% tariff if origin met",
+          "whyThisRecommendation": "The UK ZEV mandate requires rising zero-emission fleet shares, creating strong replacement and commercial-EV pack demand. UK-EU/FTA Rules of Origin compliance unlocks 0% tariff access.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% TCA)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (8–11 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$1.65B",
+          "yoyGrowth": "+16.2%",
+          "scoreBreakdown": {
+            "demand": 86,
+            "tariffAdvantage": 84,
+            "paymentReliability": 88,
+            "logistics": 60
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 68,
+          "reason": "Huge commercial EV market, offset by IRA origin & 301 rules",
+          "whyThisRecommendation": "US commercial fleet electrification offers high unit margins, but Inflation Reduction Act (IRA) critical-mineral sourcing rules and Section 301 tariff exposure require careful BOM origin structuring.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Low (3.4%–25%)",
+          "paymentReliability": "Excellent",
+          "logistics": "Slow (22–28 days DG)",
+          "entryBarrier": "High",
+          "marketSize": "$11.2B",
+          "yoyGrowth": "+19.0%",
+          "scoreBreakdown": {
+            "demand": 92,
+            "tariffAdvantage": 42,
+            "paymentReliability": 91,
+            "logistics": 46
+          }
+        }
+      ],
+      "riskSnapshot": {
+        "overallRisk": "High",
+        "tariffRisk": "Moderate",
+        "sanctionsExposure": "Moderate",
+        "documentationComplexity": "High",
+        "regulatoryChangeAlert": "EU Battery Regulation (2023/1542) carbon footprint declaration & UN 38.3 Class 9 ADR rules",
+        "attentionPoints": [
+          "UN 38.3 test summary and Class 9 Dangerous Goods (UN 3480 / UN 3481) packaging certification are mandatory before carrier acceptance.",
+          "EU Battery Regulation requires verified carbon footprint declarations and QR-linked Digital Battery Passport readiness.",
+          "Confirm critical-mineral and cell origin percentages to avoid non-preferential 2.7% EU or 25% US Section 301 tariffs."
+        ]
+      }
+    },
+    "marketIntelligence": {
+      "insight": "Central and Western Europe lead near-term export ROI for HS 8507.60 where ADR road freight and preferential origin rules align; North America offers scale but carries steep tariff and DG ocean-slot friction.",
+      "markets": [
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 89,
+          "reason": "OEM gigafactory demand + 0% duty with Rules of Origin",
+          "whyThisRecommendation": "Germany anchors European EV powertrain assembly with persistent tier-1 pack sourcing demand. Zero customs duty under preferential origin and AAA/AA-rated OEM payment reliability drive an 89/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Pref.)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (5–7 days ADR)",
+          "entryBarrier": "High",
+          "marketSize": "$8.40B",
+          "yoyGrowth": "+21.5%",
+          "scoreBreakdown": {
+            "demand": 95,
+            "tariffAdvantage": 90,
+            "paymentReliability": 93,
+            "logistics": 74
+          }
+        },
+        {
+          "country": "Hungary",
+          "countryCode": "HU",
+          "region": "European Union",
+          "score": 85,
+          "reason": "Fastest-growing Central European EV assembly hub",
+          "whyThisRecommendation": "Hungary hosts major European OEM and tier-1 battery integration plants in Debrecen and Győr. Direct ADR road corridors and duty-free EU market access keep landed costs competitive.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Pref.)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days ADR)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$2.95B",
+          "yoyGrowth": "+28.4%",
+          "scoreBreakdown": {
+            "demand": 94,
+            "tariffAdvantage": 89,
+            "paymentReliability": 80,
+            "logistics": 72
+          }
+        },
+        {
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "region": "Europe (Non-EU)",
+          "score": 80,
+          "reason": "ZEV mandate demand + TCA 0% tariff if origin met",
+          "whyThisRecommendation": "The UK ZEV mandate requires rising zero-emission fleet shares, creating strong replacement and commercial-EV pack demand. UK-EU/FTA Rules of Origin compliance unlocks 0% tariff access.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% TCA)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (8–11 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$1.65B",
+          "yoyGrowth": "+16.2%",
+          "scoreBreakdown": {
+            "demand": 86,
+            "tariffAdvantage": 84,
+            "paymentReliability": 88,
+            "logistics": 60
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 68,
+          "reason": "Huge commercial EV market, offset by IRA origin & 301 rules",
+          "whyThisRecommendation": "US commercial fleet electrification offers high unit margins, but Inflation Reduction Act (IRA) critical-mineral sourcing rules and Section 301 tariff exposure require careful BOM origin structuring.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Low (3.4%–25%)",
+          "paymentReliability": "Excellent",
+          "logistics": "Slow (22–28 days DG)",
+          "entryBarrier": "High",
+          "marketSize": "$11.2B",
+          "yoyGrowth": "+19.0%",
+          "scoreBreakdown": {
+            "demand": 92,
+            "tariffAdvantage": 42,
+            "paymentReliability": 91,
+            "logistics": 46
+          }
+        },
+        {
+          "country": "India",
+          "countryCode": "IN",
+          "region": "South Asia",
+          "score": 57,
+          "reason": "High BCD import duty (15%–20%) favoring local cell/pack assembly",
+          "whyThisRecommendation": "India's EV 2W/3W and bus segments are expanding, but Basic Customs Duty (15%–20%) on finished battery packs plus BIS certification delays heavily penalize imported pack economics.",
+          "demand": "Moderate",
+          "demandTrend": "up",
+          "tariffAdvantage": "Low (15%–20% BCD)",
+          "paymentReliability": "Moderate",
+          "logistics": "Slow (20–26 days DG)",
+          "entryBarrier": "High",
+          "marketSize": "$920M",
+          "yoyGrowth": "+14.8%",
+          "scoreBreakdown": {
+            "demand": 78,
+            "tariffAdvantage": 30,
+            "paymentReliability": 62,
+            "logistics": 48
+          }
+        }
+      ]
+    },
+    "riskCompliance": {
+      "insight": "HS 8507.60 carries High operational and regulatory compliance requirements: Class 9 Dangerous Goods certification, State-of-Charge (SoC <= 30%) limits, and EU Battery Regulation traceability must be cleared before dispatch.",
+      "overallRisk": "High",
+      "tariffRate": "0% (EU/UK Pref. Origin) | 2.7% (EU MFN) | 3.4%–25% (US)",
+      "sanctionsStatus": "Moderate Screening (Critical Minerals & Foreign Entity of Concern Audit)",
+      "requiredDocs": [
+        {
+          "id": "ev-doc-un383",
+          "name": "UN 38.3 Test Summary & MSDS (Class 9 DG)",
+          "code": "UN 3480 / ADR",
+          "mandatory": true,
+          "issuingAuthority": "Accredited Testing Lab",
+          "notes": "Mandatory for all road, sea (IMDG), and air (IATA) lithium-ion shipments."
+        },
+        {
+          "id": "ev-doc-dgd",
+          "name": "Dangerous Goods Declaration (ADR / IMDG)",
+          "code": "DGD-CL9",
+          "mandatory": true,
+          "issuingAuthority": "Certified DG Consignor",
+          "notes": "Must verify <= 30% State of Charge (SoC) and UN-approved fire-retardant packaging."
+        },
+        {
+          "id": "ev-doc-origin",
+          "name": "EUR.1 / Supplier's Long-Term Origin Declaration",
+          "code": "EUR.1 / BOM",
+          "mandatory": true,
+          "issuingAuthority": "Chamber of Commerce / Exporter",
+          "notes": "Required to prove EU/UK Rules of Origin threshold and avoid MFN duty."
+        },
+        {
+          "id": "ev-doc-passport",
+          "name": "EU Battery Carbon Footprint & Due Diligence File",
+          "code": "EU 2023/1542",
+          "mandatory": true,
+          "issuingAuthority": "Manufacturer",
+          "notes": "Covers cobalt/lithium/nickel supply chain traceability and lifecycle CO2e."
+        }
+      ],
+      "regulatoryAlerts": [
+        {
+          "id": "ev-alert-eu-bat",
+          "title": "EU Battery Regulation Carbon Footprint Enforcement",
+          "jurisdiction": "European Union",
+          "severity": "High",
+          "effectiveDate": "Active Phased Compliance",
+          "summary": "EV battery packs (>2 kWh) placed on the EU market require verified manufacturing carbon footprint declarations and traceable BMS serial data."
+        },
+        {
+          "id": "ev-alert-us-feoc",
+          "title": "US Section 301 & IRA Foreign Entity of Concern Rules",
+          "jurisdiction": "United States",
+          "severity": "High",
+          "effectiveDate": "Active",
+          "summary": "Packs containing cells or critical minerals from restricted jurisdictions face 25% Section 301 tariffs and loss of commercial EV tax credits."
+        }
+      ],
+      "attentionPoints": [
+        "Verify State of Charge (SoC) is capped at <= 30% with terminal short-circuit protection prior to loading.",
+        "Confirm carrier DG slot allocation 14 days ahead for IMDG sea freight or book dedicated ADR temperature-controlled trucks for EU lanes.",
+        "Maintain cell-lot BOM origin records to substantiate preferential tariff claims during customs post-clearance audits."
+      ]
+    },
+    "pricingEvaluation": {
+      "insight": "High-voltage LFP/NMC EV battery packs trade in a $118–$154 per kWh FOB benchmark band; margin risk is Moderate due to lithium carbonate volatility and specialized DG freight surcharges.",
+      "benchmarkRange": "$118 – $154 / kWh",
+      "fobAverage": "$134 / kWh FOB",
+      "marginRisk": "Moderate",
+      "buyerRiskScore": 88,
+      "supplierRiskScore": 79,
+      "partners": [
+        {
+          "name": "Bavaria ePowertrain GmbH",
+          "country": "Germany",
+          "type": "Buyer",
+          "riskScore": 92,
+          "creditRating": "AA (Euler Hermes)",
+          "paymentTerms": "45 Days Net / Supply Agreement",
+          "note": "Tier-1 commercial vehicle integrator with long-term framework off-take."
+        },
+        {
+          "name": "Pannon EV Systems Kft.",
+          "country": "Hungary",
+          "type": "Buyer",
+          "riskScore": 84,
+          "creditRating": "A- (Coface)",
+          "paymentTerms": "20% Deposit, 80% Irrevocable L/C",
+          "note": "Rapidly scaling pack-to-chassis assembly plant; strong OEM backing."
+        },
+        {
+          "name": "Midlands Fleet Electrification Ltd",
+          "country": "United Kingdom",
+          "type": "Buyer",
+          "riskScore": 81,
+          "creditRating": "A (Experian)",
+          "paymentTerms": "Confirmed L/C at 30 Days",
+          "note": "Commercial bus & van upfitter; consistent quarterly call-offs."
+        }
+      ],
+      "evaluationCriteria": [
+        {
+          "criterion": "Cell Chemistry & Lithium Indexation (LFP / NMC)",
+          "weight": "40%",
+          "benchmark": "Quarterly LCE spot pass-through",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "DG Class 9 Insurance & Packaging Cost",
+          "weight": "25%",
+          "benchmark": "$6–$10 / kWh logistics adder",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "Buyer Credit & OEM Warranty Escrow",
+          "weight": "20%",
+          "benchmark": "8-year / 160,000 km reserve",
+          "status": "Low"
+        },
+        {
+          "criterion": "Rules of Origin BOM Compliance",
+          "weight": "15%",
+          "benchmark": ">= 50% qualifying value content",
+          "status": "Moderate"
+        }
+      ]
+    },
+    "operationsAssistant": {
+      "insight": "ADR-certified road freight under DAP (Germany/Hungary) minimizes dangerous-goods port dwell; prepare UN 38.3 test summaries and DG declarations 7 days before dispatch.",
+      "documentChecklist": [
+        {
+          "id": "ev-ops-1",
+          "name": "Commercial Invoice & DG Packing List",
+          "code": "CI / PL",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "State kWh capacity, UN 3480 Class 9 classification, and net lithium content."
+        },
+        {
+          "id": "ev-ops-2",
+          "name": "UN 38.3 Test Summary & SDS",
+          "code": "UN 38.3",
+          "mandatory": true,
+          "issuingAuthority": "Certified Lab",
+          "notes": "Required by all ADR truckers, ocean lines, and customs brokers."
+        },
+        {
+          "id": "ev-ops-3",
+          "name": "Dangerous Goods Declaration (ADR / IMDG)",
+          "code": "DGD",
+          "mandatory": true,
+          "issuingAuthority": "DG Safety Advisor",
+          "notes": "Confirms Packing Instruction P903/LP903 and SoC <= 30%."
+        },
+        {
+          "id": "ev-ops-4",
+          "name": "EUR.1 / A.TR Origin Certificate",
+          "code": "EUR.1",
+          "mandatory": true,
+          "issuingAuthority": "Customs / Chamber",
+          "notes": "Unlocks 0% preferential duty into DE, HU, and UK."
+        },
+        {
+          "id": "ev-ops-5",
+          "name": "CMR ADR Consignment Note / DG Bill of Lading",
+          "code": "CMR-ADR",
+          "mandatory": true,
+          "issuingAuthority": "Carrier",
+          "notes": "Must include emergency response contact and tunnel restriction code."
+        }
+      ],
+      "recommendedIncoterms": [
+        {
+          "code": "DAP",
+          "name": "Delivered at Place (Named OEM / Tier-1 Plant)",
+          "recommendedFor": "ADR temperature-controlled road freight to Germany & Hungary",
+          "riskTransfer": "At buyer's receiving dock prior to unloading",
+          "tradeOff": "Allows seller to control certified DG carriers and temperature monitoring, reducing transit damage claims.",
+          "isPrimary": true
+        },
+        {
+          "code": "FCA",
+          "name": "Free Carrier (Origin DG-Certified Warehouse)",
+          "recommendedFor": "Large OEM buyers managing their own ADR/IMDG milk-runs",
+          "riskTransfer": "When handed over to buyer's nominated DG carrier",
+          "tradeOff": "Eliminates seller's Class 9 ocean/road capacity risk while retaining export customs control."
+        },
+        {
+          "code": "CIF",
+          "name": "Cost, Insurance & Freight (UK / US Port)",
+          "recommendedFor": "Sea freight in DG-approved reefer/ventilated containers",
+          "riskTransfer": "On board vessel at origin port",
+          "tradeOff": "Requires higher marine cargo insurance premiums for Class 9 lithium-ion cargo."
+        }
+      ],
+      "logisticsOptions": [
+        {
+          "mode": "Road Freight",
+          "transitTime": "3–7 days (ADR EU Corridor)",
+          "costEstimate": "$2,600 – $3,800 per ADR FTL",
+          "reliability": "High (94% on-time)",
+          "bestFor": "Germany & Hungary OEM just-in-time pack deliveries"
+        },
+        {
+          "mode": "Sea Freight",
+          "transitTime": "22–28 days (US) / 8–11 days (UK)",
+          "costEstimate": "$3,900 – $5,400 per 40ft DG Container",
+          "reliability": "Moderate (81% on-time due to DG rollovers)",
+          "bestFor": "High-volume commercial fleet packs to UK or US"
+        },
+        {
+          "mode": "Air Freight",
+          "transitTime": "2–4 days (Cargo Aircraft Only)",
+          "costEstimate": "$7.80 – $11.50 / kg (CAO DG)",
+          "reliability": "High (92% on-time)",
+          "bestFor": "Engineering validation prototypes (< 35 kg modules or special DG approval)"
+        }
+      ]
+    },
+    "forecastScenarios": {
+      "insight": "Base-case demand for EV battery packs is projected to grow +22.4% YoY over the next 12 months, propelled by EU 2025/2026 fleet CO2 targets and commercial vehicle electrification.",
+      "demandOutlook": "+22.4% YoY (High-Growth Electrification Cycle)",
+      "freightTrend": "Tight DG Capacity (+6% QoQ ADR/IMDG rates)",
+      "fxSensitivity": "Moderate",
+      "scenarios": [
+        {
+          "name": "Base",
+          "probability": "55%",
+          "demandChange": "+22.4% YoY",
+          "marginImpact": "+1.8% EBITDA",
+          "summary": "European OEM model launches and commercial van electrification sustain high utilization, while LFP price stability supports pack margins.",
+          "drivers": [
+            "EU fleet CO2 compliance driving OEM EV production ramp",
+            "Steady LFP cell supply keeping pack ASPs competitive",
+            "Hungarian & German tier-1 assembly plant expansions"
+          ]
+        },
+        {
+          "name": "Upside",
+          "probability": "25%",
+          "demandChange": "+34.0% YoY",
+          "marginImpact": "+4.5% EBITDA",
+          "summary": "Accelerated European commercial fleet subsidies and faster UK ZEV adoption trigger multi-year supply agreements.",
+          "drivers": [
+            "New municipal e-bus & logistics van tenders in DE/UK",
+            "Higher localization premiums for EU-origin compliant packs",
+            "Easing lithium carbonate & electrolyte input costs"
+          ]
+        },
+        {
+          "name": "Downside",
+          "probability": "20%",
+          "demandChange": "+9.5% YoY",
+          "marginImpact": "-2.9% EBITDA",
+          "summary": "Stricter Rules of Origin enforcement or delayed OEM platform launches slow pack call-offs and increase inventory carrying costs.",
+          "drivers": [
+            "Failure to meet EU/UK origin thresholds triggering MFN duties",
+            "IMDG Class 9 vessel space bottlenecks raising freight surcharges",
+            "Temporary EV demand softness in Western European retail sales"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "brake-calipers",
+    "name": "Brake calipers",
+    "hsCode": "HS 8708.30",
+    "category": "Automotive Braking & Chassis Components",
+    "aliases": [
+      "brake calipers",
+      "brake calipers (hs 8708.30)",
+      "8708.30",
+      "hs 8708.30",
+      "870830",
+      "disc brake calipers",
+      "brakes and servo-brakes"
+    ],
+    "unit": "per unit (cast-iron / aluminum OEM & aftermarket caliper)",
+    "overview": {
+      "insight": "Germany and Poland lead export opportunities for Brake calipers (HS 8708.30) thanks to dense OEM/IAM aftermarket distribution and 0% customs duty, while compliance risk is Moderate due to ECE R90 homologation and EU CBAM iron/aluminum reporting.",
+      "topMarkets": [
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 91,
+          "reason": "Europe's largest IAM & OEM braking hub + 0% duty",
+          "whyThisRecommendation": "Germany's independent aftermarket (IAM) and tier-1 remanufacturing hubs generate steady year-round call-offs for HS 8708.30. Duty-free access and top-tier buyer payment reliability yield a 91/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (4–6 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$1.85B",
+          "yoyGrowth": "+7.2%",
+          "scoreBreakdown": {
+            "demand": 92,
+            "tariffAdvantage": 96,
+            "paymentReliability": 93,
+            "logistics": 84
+          }
+        },
+        {
+          "country": "Poland",
+          "countryCode": "PL",
+          "region": "European Union",
+          "score": 87,
+          "reason": "Major EU chassis assembly & aftermarket warehouse hub",
+          "whyThisRecommendation": "Poland serves as a Central European distribution base for pan-European automotive parts wholesalers. Fast road transit and 0% EU tariff access make it ideal for high-turn SKU replenishment.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$640M",
+          "yoyGrowth": "+9.6%",
+          "scoreBreakdown": {
+            "demand": 89,
+            "tariffAdvantage": 95,
+            "paymentReliability": 81,
+            "logistics": 83
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 82,
+          "reason": "Aging vehicle parc driving strong aftermarket caliper demand",
+          "whyThisRecommendation": "With average US vehicle age exceeding 12.5 years, aftermarket brake caliper replacement is booming. Competitive 2.5% MFN duty and strong national distributor credit support an 82/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Moderate (2.5% MFN)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (18–22 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$2.40B",
+          "yoyGrowth": "+6.8%",
+          "scoreBreakdown": {
+            "demand": 91,
+            "tariffAdvantage": 78,
+            "paymentReliability": 90,
+            "logistics": 64
+          }
+        },
+        {
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "region": "Europe (Non-EU)",
+          "score": 76,
+          "reason": "Steady aftermarket volume with post-Brexit customs steps",
+          "whyThisRecommendation": "UK motor factors maintain consistent demand for passenger and LCV brake calipers. Zero tariff under preferential origin applies, though UKCA/ECE marking and customs declarations add minor lead time.",
+          "demand": "Moderate",
+          "demandTrend": "stable",
+          "tariffAdvantage": "High (0% Pref.)",
+          "paymentReliability": "Good",
+          "logistics": "Moderate (7–10 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$520M",
+          "yoyGrowth": "+4.1%",
+          "scoreBreakdown": {
+            "demand": 76,
+            "tariffAdvantage": 86,
+            "paymentReliability": 82,
+            "logistics": 62
+          }
+        }
+      ],
+      "riskSnapshot": {
+        "overallRisk": "Moderate",
+        "tariffRisk": "Low",
+        "sanctionsExposure": "Low",
+        "documentationComplexity": "Moderate",
+        "regulatoryChangeAlert": "EU CBAM iron/aluminum precursor reporting & ECE R90 aftermarket homologation",
+        "attentionPoints": [
+          "Ensure ECE R90 approval numbers and IATF 16949 quality certificates are linked to every aftermarket SKU.",
+          "Cast-iron and aluminum caliper housings may trigger EU CBAM embedded-emissions data requests from EU importers.",
+          "US-bound shipments must carry permanent country-of-origin die-cast/laser markings per CBP Section 304."
+        ]
+      }
+    },
+    "marketIntelligence": {
+      "insight": "EU automotive hubs (Germany, Poland) offer the highest near-term margin velocity for HS 8708.30 due to 0% duty and 4-day road replenishment, while the US aftermarket provides deep volume for container-load exports.",
+      "markets": [
+        {
+          "country": "Germany",
+          "countryCode": "DE",
+          "region": "European Union",
+          "score": 91,
+          "reason": "Europe's largest IAM & OEM braking hub + 0% duty",
+          "whyThisRecommendation": "Germany's independent aftermarket (IAM) and tier-1 remanufacturing hubs generate steady year-round call-offs for HS 8708.30. Duty-free access and top-tier buyer payment reliability yield a 91/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Excellent",
+          "logistics": "Fast (4–6 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$1.85B",
+          "yoyGrowth": "+7.2%",
+          "scoreBreakdown": {
+            "demand": 92,
+            "tariffAdvantage": 96,
+            "paymentReliability": 93,
+            "logistics": 84
+          }
+        },
+        {
+          "country": "Poland",
+          "countryCode": "PL",
+          "region": "European Union",
+          "score": 87,
+          "reason": "Major EU chassis assembly & aftermarket warehouse hub",
+          "whyThisRecommendation": "Poland serves as a Central European distribution base for pan-European automotive parts wholesalers. Fast road transit and 0% EU tariff access make it ideal for high-turn SKU replenishment.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "High (0% Duty)",
+          "paymentReliability": "Good",
+          "logistics": "Fast (3–5 days)",
+          "entryBarrier": "Low",
+          "marketSize": "$640M",
+          "yoyGrowth": "+9.6%",
+          "scoreBreakdown": {
+            "demand": 89,
+            "tariffAdvantage": 95,
+            "paymentReliability": 81,
+            "logistics": 83
+          }
+        },
+        {
+          "country": "United States",
+          "countryCode": "US",
+          "region": "North America",
+          "score": 82,
+          "reason": "Aging vehicle parc driving strong aftermarket caliper demand",
+          "whyThisRecommendation": "With average US vehicle age exceeding 12.5 years, aftermarket brake caliper replacement is booming. Competitive 2.5% MFN duty and strong national distributor credit support an 82/100 score.",
+          "demand": "Strong",
+          "demandTrend": "up",
+          "tariffAdvantage": "Moderate (2.5% MFN)",
+          "paymentReliability": "Excellent",
+          "logistics": "Moderate (18–22 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$2.40B",
+          "yoyGrowth": "+6.8%",
+          "scoreBreakdown": {
+            "demand": 91,
+            "tariffAdvantage": 78,
+            "paymentReliability": 90,
+            "logistics": 64
+          }
+        },
+        {
+          "country": "United Kingdom",
+          "countryCode": "GB",
+          "region": "Europe (Non-EU)",
+          "score": 76,
+          "reason": "Steady aftermarket volume with post-Brexit customs steps",
+          "whyThisRecommendation": "UK motor factors maintain consistent demand for passenger and LCV brake calipers. Zero tariff under preferential origin applies, though UKCA/ECE marking and customs declarations add minor lead time.",
+          "demand": "Moderate",
+          "demandTrend": "stable",
+          "tariffAdvantage": "High (0% Pref.)",
+          "paymentReliability": "Good",
+          "logistics": "Moderate (7–10 days)",
+          "entryBarrier": "Moderate",
+          "marketSize": "$520M",
+          "yoyGrowth": "+4.1%",
+          "scoreBreakdown": {
+            "demand": 76,
+            "tariffAdvantage": 86,
+            "paymentReliability": 82,
+            "logistics": 62
+          }
+        },
+        {
+          "country": "Brazil",
+          "countryCode": "BR",
+          "region": "South America",
+          "score": 58,
+          "reason": "High Mercosur import tariff (14%–16%) + INMETRO certification",
+          "whyThisRecommendation": "Although Brazil's aftermarket fleet is large, 14%–16% MFN tariffs, cascading local taxes, and mandatory INMETRO automotive parts certification compress net exporter margins.",
+          "demand": "Moderate",
+          "demandTrend": "stable",
+          "tariffAdvantage": "Low (16% Duty)",
+          "paymentReliability": "Moderate",
+          "logistics": "Slow (25–30 days)",
+          "entryBarrier": "High",
+          "marketSize": "$340M",
+          "yoyGrowth": "+2.9%",
+          "scoreBreakdown": {
+            "demand": 70,
+            "tariffAdvantage": 34,
+            "paymentReliability": 64,
+            "logistics": 52
+          }
+        }
+      ]
+    },
+    "riskCompliance": {
+      "insight": "Tariff and sanctions risks are Low across EU, UK, and US corridors, but safety-critical automotive homologation (IATF 16949, ECE R90) and US country-of-origin marking require strict pre-shipment checks.",
+      "overallRisk": "Moderate",
+      "tariffRate": "0% (EU/UK Pref.) | 2.5% (US MFN) | 16% (Brazil)",
+      "sanctionsStatus": "Clear (Standard Denied-Party & Origin Screening)",
+      "requiredDocs": [
+        {
+          "id": "bc-doc-ci",
+          "name": "Commercial Invoice & SKU Packing List",
+          "code": "CI / PL",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "Detail OEM cross-reference numbers, caliper type (EPB/hydraulic), and pallet weights."
+        },
+        {
+          "id": "bc-doc-iatf",
+          "name": "IATF 16949 & ECE R90 Homologation Certificate",
+          "code": "IATF / R90",
+          "mandatory": true,
+          "issuingAuthority": "Accredited Automotive Body",
+          "notes": "Essential for EU aftermarket compliance and tier-1 supplier onboarding."
+        },
+        {
+          "id": "bc-doc-atr",
+          "name": "A.TR / EUR.1 Movement Certificate",
+          "code": "A.TR / EUR.1",
+          "mandatory": true,
+          "issuingAuthority": "Chamber of Commerce / Customs",
+          "notes": "Unlocks 0% preferential duty in Germany, Poland, and UK."
+        },
+        {
+          "id": "bc-doc-cbam",
+          "name": "Foundry Cast-Iron / Aluminum Emissions Sheet",
+          "code": "CBAM-DATA",
+          "mandatory": false,
+          "issuingAuthority": "Foundry / Manufacturer",
+          "notes": "Requested by EU importers for raw casting precursor emissions tracking."
+        }
+      ],
+      "regulatoryAlerts": [
+        {
+          "id": "bc-alert-cbam",
+          "title": "EU CBAM Foundry Emissions Verification",
+          "jurisdiction": "European Union",
+          "severity": "Moderate",
+          "effectiveDate": "Active",
+          "summary": "EU distributors increasingly require foundry-level CO2e data for nodular cast-iron and aluminum brake caliper housings."
+        },
+        {
+          "id": "bc-alert-us-mark",
+          "title": "US CBP Country-of-Origin Marking Enforcement",
+          "jurisdiction": "United States",
+          "severity": "Low",
+          "effectiveDate": "Ongoing",
+          "summary": "Aftermarket auto parts must have legible, permanent origin stamping on both the casting and retail box."
+        }
+      ],
+      "attentionPoints": [
+        "Verify whether electronic parking brake (EPB) integrated calipers require additional EMC/ECE R10 test reports.",
+        "Apply VCI anti-corrosion paper and ISPM-15 heat-treated pallets to prevent sea-transit surface rust.",
+        "Ensure TecDoc / ACES & PIES catalog mapping matches buyer SKU labels to avoid warehouse receiving rejections."
+      ]
+    },
+    "pricingEvaluation": {
+      "insight": "OEM/IAM brake calipers trade in a $28–$54 FOB benchmark band per unit (higher for EPB-integrated units); margin risk is Low when indexing nodular iron and aluminum ingot costs.",
+      "benchmarkRange": "$28 – $54",
+      "fobAverage": "$39.50 FOB",
+      "marginRisk": "Low",
+      "buyerRiskScore": 87,
+      "supplierRiskScore": 84,
+      "partners": [
+        {
+          "name": "RheinBremse Autoteile GmbH",
+          "country": "Germany",
+          "type": "Buyer",
+          "riskScore": 91,
+          "creditRating": "AA- (Euler Hermes)",
+          "paymentTerms": "45 Days Net (SEPA)",
+          "note": "Leading German IAM wholesaler with 15-year clean payment track record."
+        },
+        {
+          "name": "Vistula Chassis & Parts Sp. z o.o.",
+          "country": "Poland",
+          "type": "Buyer",
+          "riskScore": 84,
+          "creditRating": "A (Coface)",
+          "paymentTerms": "30 Days Net / Credit Insured",
+          "note": "High-frequency Central European distributor; strong seasonal brake demand."
+        },
+        {
+          "name": "Midwest Aftermarket Supply Inc.",
+          "country": "United States",
+          "type": "Buyer",
+          "riskScore": 82,
+          "creditRating": "A- (Dun & Bradstreet)",
+          "paymentTerms": "30% Deposit, 70% CAD",
+          "note": "National US brake specialist ordering 40ft FCL mixed-SKU assortments."
+        }
+      ],
+      "evaluationCriteria": [
+        {
+          "criterion": "Nodular Iron & Aluminum Casting Index",
+          "weight": "35%",
+          "benchmark": "Quarterly alloy surcharge (+/- 4%)",
+          "status": "Low"
+        },
+        {
+          "criterion": "Core-Return / Remanufacturing Allowance",
+          "weight": "25%",
+          "benchmark": "Zero core-return (new-unit IAM)",
+          "status": "Low"
+        },
+        {
+          "criterion": "Product Liability & Recall Insurance",
+          "weight": "25%",
+          "benchmark": "$5M minimum automotive coverage",
+          "status": "Moderate"
+        },
+        {
+          "criterion": "FX Exposure (EUR / USD)",
+          "weight": "15%",
+          "benchmark": "Matched currency invoicing",
+          "status": "Low"
+        }
+      ]
+    },
+    "operationsAssistant": {
+      "insight": "DAP Germany/Poland via road freight or FOB/CIF for US 20ft FCL shipments provide the lowest landed cost per caliper; use VCI rust-inhibitor packaging on all ocean lanes.",
+      "documentChecklist": [
+        {
+          "id": "bc-ops-1",
+          "name": "Commercial Invoice & Barcode Packing List",
+          "code": "CI / PL",
+          "mandatory": true,
+          "issuingAuthority": "Exporter",
+          "notes": "Include HS 8708.30, EAN/UPC codes, and unit counts per carton."
+        },
+        {
+          "id": "bc-ops-2",
+          "name": "IATF 16949 & ECE R90 Compliance Pack",
+          "code": "ECE R90",
+          "mandatory": true,
+          "issuingAuthority": "Manufacturer",
+          "notes": "Required for EU/UK customs and distributor QA intake."
+        },
+        {
+          "id": "bc-ops-3",
+          "name": "A.TR / EUR.1 Origin Certificate",
+          "code": "A.TR",
+          "mandatory": true,
+          "issuingAuthority": "Chamber / Customs",
+          "notes": "Secures 0% duty in Germany, Poland, and UK."
+        },
+        {
+          "id": "bc-ops-4",
+          "name": "CMR Road Note or Clean On-Board B/L",
+          "code": "CMR / B/L",
+          "mandatory": true,
+          "issuingAuthority": "Carrier",
+          "notes": "CMR for EU road corridors; B/L for US ocean containers."
+        },
+        {
+          "id": "bc-ops-5",
+          "name": "ISPM-15 Pallet & VCI Rust-Protection Spec",
+          "code": "ISPM-15",
+          "mandatory": true,
+          "issuingAuthority": "Exporter / Packer",
+          "notes": "Prevents customs quarantine and moisture corrosion."
+        }
+      ],
+      "recommendedIncoterms": [
+        {
+          "code": "DAP",
+          "name": "Delivered at Place (Named EU Distribution Center)",
+          "recommendedFor": "Road freight to Germany & Poland",
+          "riskTransfer": "Upon arrival at buyer's central warehouse",
+          "tradeOff": "Simplifies buyer procurement and improves win-rate on pan-European IAM tenders.",
+          "isPrimary": true
+        },
+        {
+          "code": "CIF",
+          "name": "Cost, Insurance & Freight (US East Coast Port)",
+          "recommendedFor": "20ft FCL heavy-density ocean shipments to US",
+          "riskTransfer": "On board vessel at origin port",
+          "tradeOff": "Ideal for heavy cast-iron shipments where 20ft FCL weight limits are reached before volume limits."
+        },
+        {
+          "code": "FOB",
+          "name": "Free On Board (Origin Port)",
+          "recommendedFor": "Large US/UK buyers with contracted ocean rates",
+          "riskTransfer": "On board vessel at origin port",
+          "tradeOff": "Cleanest working-capital handoff for seller."
+        }
+      ],
+      "logisticsOptions": [
+        {
+          "mode": "Road Freight",
+          "transitTime": "3–6 days (EU Corridor)",
+          "costEstimate": "$1,350 – $1,950 per FTL / $165 per pallet",
+          "reliability": "High (96% on-time)",
+          "bestFor": "Germany & Poland weekly aftermarket replenishment"
+        },
+        {
+          "mode": "Sea Freight",
+          "transitTime": "18–22 days (US East Coast)",
+          "costEstimate": "$1,950 – $2,750 per 20ft FCL (heavyweight)",
+          "reliability": "Moderate-High (89% on-time)",
+          "bestFor": "Bulk cast-iron caliper orders to US distributors"
+        },
+        {
+          "mode": "Air Freight",
+          "transitTime": "2–3 days",
+          "costEstimate": "$3.50 – $4.90 / kg",
+          "reliability": "Very High (98% on-time)",
+          "bestFor": "Urgent PPAP samples or line-down OEM replacements"
+        }
+      ]
+    },
+    "forecastScenarios": {
+      "insight": "Base-case demand for brake calipers is projected to grow +7.4% YoY over the next 12 months, supported by an aging global vehicle parc and rising adoption of higher-value aluminum & EPB calipers.",
+      "demandOutlook": "+7.4% YoY (Resilient Aftermarket + EPB Mix Shift)",
+      "freightTrend": "Stable (-2% QoQ on EU-US lanes)",
+      "fxSensitivity": "Low",
+      "scenarios": [
+        {
+          "name": "Base",
+          "probability": "60%",
+          "demandChange": "+7.4% YoY",
+          "marginImpact": "+1.4% EBITDA",
+          "summary": "Steady European and North American aftermarket replacement cycles and growing EPB caliper penetration lift average selling prices.",
+          "drivers": [
+            "Record average fleet age (12+ years) in EU and US",
+            "Shift toward higher-margin electronic parking brake (EPB) units",
+            "Stable nodular cast-iron & aluminum foundry input costs"
+          ]
+        },
+        {
+          "name": "Upside",
+          "probability": "25%",
+          "demandChange": "+12.1% YoY",
+          "marginImpact": "+3.1% EBITDA",
+          "summary": "Nearshoring of European tier-1 braking programs and new commercial EV fleet orders boost multi-year OEM contracts.",
+          "drivers": [
+            "EU OEMs diversifying away from single-region Asian sourcing",
+            "Higher aluminum caliper adoption for EV weight reduction",
+            "Lower European road diesel surcharges"
+          ]
+        },
+        {
+          "name": "Downside",
+          "probability": "15%",
+          "demandChange": "+2.5% YoY",
+          "marginImpact": "-1.8% EBITDA",
+          "summary": "Distributor destocking or sharper foundry energy spikes temporarily compress aftermarket order sizes and casting margins.",
+          "drivers": [
+            "IAM distributor inventory normalization in Germany",
+            "Foundry electricity & pig-iron cost volatility",
+            "Longer ocean lead times on US East Coast routes"
+          ]
+        }
+      ]
+    }
+  }
+]
